@@ -1,6 +1,6 @@
 {
   "name": "ecma-three-js",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Three.js done properly: scene graph and render loop, vectors/coordinate spaces, quaternions/rotations, graphics trigonometry (sin/cos/tan/atan2), BufferGeometry attributes and procedural generation, materials/lights/environment, custom shaders and onBeforeCompile, draw-call batching with InstancedMesh and BatchedMesh, instanced attributes and indirect draws, GPU memory discipline, frustum culling/LOD, transform animation and skinning, cameras/controls/depth precision, glTF/DRACO/KTX2 loading, raycasting and picking, and colour/post-processing/render targets.",
   "tags": [
     "ecmascript",
@@ -19,7 +19,16 @@
     "indirect-draws",
     "gltf",
     "raycasting",
-    "post-processing"
+    "post-processing",
+    "webgpu",
+    "tsl",
+    "particles",
+    "physics",
+    "shadows",
+    "react-three-fiber",
+    "webxr",
+    "spatial-audio",
+    "profiling"
   ],
   "entrypoint": "SKILL.md"
 }

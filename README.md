@@ -45,12 +45,18 @@ it route by tag and load guides as topics come up. Pair it with the
 | `geometry/` | BufferGeometry attributes/indexing/interleaving, procedural generation and winding |
 | `materials/` | Standard/physical materials, environment lighting, shadow and program budgets |
 | `shaders/` | ShaderMaterial vs RawShaderMaterial, onBeforeCompile chunk injection, cache keys |
-| `performance/` | Draw-call batching and instancing, GPU instancing/indirect draws, GPU memory/disposal, culling/LOD/overdraw |
+| `performance/` | Draw-call batching and instancing, GPU instancing/indirect draws, GPU memory/disposal, culling/LOD/overdraw, sprites/billboards/impostors, Spector/GPU-timer profiling |
 | `animation/` | Transform animation, AnimationMixer, skinning and morph target budgets |
 | `cameras/` | Perspective/orthographic choices, controls integration, depth precision |
-| `assets/` | glTF loading, DRACO geometry, KTX2 textures, progress and sharing |
+| `assets/` | glTF loading, DRACO geometry, KTX2 textures, progress and sharing, SDF text rendering |
 | `interaction/` | Raycaster discipline, InstancedMesh picking, BVH acceleration |
-| `rendering/` | Linear colour pipeline, tone mapping, composer passes and target budgets |
+| `rendering/` | Linear colour pipeline, tone mapping, composer passes and target budgets, WebGPU/TSL compute |
+| `particles/` | GPU particles and Points systems, overdraw budgets |
+| `physics/` | Fixed-timestep simulation, interpolation, Rapier-style integration |
+| `shadows/` | Shadow mapping in depth: bias, texel density, cascades |
+| `integration/` | React Three Fiber declarative scenes with imperative frame loops |
+| `xr/` | WebXR sessions, controllers/hand tracking, comfort and frame budgets |
+| `audio/` | Positional audio, listener/emitter tuning, voice budgets |
 
 ## Stance
 

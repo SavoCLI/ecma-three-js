@@ -49,3 +49,13 @@ arrives as a rewrite. Run it at both.
 | GLTFLoader, DRACO, KTX2 textures, model loading, asset progress | `assets/loading-gltf-and-textures.md` |
 | raycasting, picking, Raycaster, instanceId, BVH acceleration | `interaction/raycasting-and-picking.md` |
 | color space, tone mapping, EffectComposer, bloom, render targets, HalfFloat | `rendering/color-postprocessing-rendertargets.md` |
+| WebGPU, WebGPURenderer, TSL node materials, compute shaders | `rendering/webgpu-and-tsl.md` |
+| particles, Points, GPU particle systems, point sprites, overdraw | `particles/gpu-particles-and-points.md` |
+| physics, Rapier/cannon, fixed timestep, interpolation, tunneling, character controllers | `physics/collision-and-fixed-timestep.md` |
+| shadows, PCF soft shadows, shadow acne/bias, cascade shadow maps, shadow cameras | `shadows/shadow-mapping-deep-dive.md` |
+| React Three Fiber, R3F, drei, declarative Three in React, useFrame | `integration/react-three-fiber.md` |
+| WebXR, VR/AR, controllers, hand tracking, immersive sessions | `xr/webxr-basics.md` |
+| sprites, billboards, impostors, camera-facing quads | `performance/sprites-billboards-impostors.md` |
+| text in 3D, SDF/MSDF fonts, Troika, TextGeometry, 3D labels | `assets/text-rendering-in-3d.md` |
+| spatial audio, PositionalAudio, AudioListener, Web Audio 3D | `audio/spatial-audio.md` |
+| Spector.js, renderer.info deep dive, GPU timer queries, profiling draws | `performance/profiling-with-spector-and-timers.md` |
